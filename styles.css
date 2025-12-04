@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+}
+
+input {
+    padding: 8px;
+    width: 70%;
+}
+
+button {
+    padding: 8px 15px;
+}
+
+.task {
+    margin: 8px 0;
+    padding: 5px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete {
+    margin-left: 10px;
+    color: red;
+    cursor: pointer;
+}
